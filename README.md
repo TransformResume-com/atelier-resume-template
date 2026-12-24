@@ -10,6 +10,14 @@
 
 A one-page A4 resume for architects in Spain and Mexico. The name, role, place and registration sit in a title block at the top right, like the corner of a drawing sheet, and each section starts at a fine line with its title in a left margin column. Light graphite sans type with one small tomato-red square as a marker, no photo, and it reads well in applicant tracking systems and in black and white.
 
+## Who this is for
+
+A one-page A4 resume for architects in Spain and Mexico.
+
+## Keywords
+
+Atelier resume template, Atelier resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
